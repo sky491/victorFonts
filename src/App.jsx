@@ -9,6 +9,7 @@ import StickyCTA from './components/layout/StickyCTA'
 import Home from './pages/Home'
 import ProjectDetail from './pages/ProjectDetail'
 import NotFound from './pages/NotFound'
+import ScrollTop from './components/layout/ScrollTop'
 
 function App() {
   const [loading, setLoading] = useState(true)
@@ -24,6 +25,7 @@ function App() {
           transition={{ duration: 0.5 }}
           className="min-h-screen flex flex-col"
         >
+          <ScrollTop />
           <ScrollProgressBar />
           <Navbar />
 
